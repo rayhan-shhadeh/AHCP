@@ -1,0 +1,77 @@
+{
+  "common": {
+    "home": "Home",
+    "about": "About Us",
+    "activities": "Activities",
+    "news": "News",
+    "contact": "Contact",
+    "donate": "Donate Now",
+    "readMore": "Read More",
+    "learnMore": "Learn More",
+    "viewAll": "View All",
+    "backToHome": "Back to Home",
+    "loading": "Loading...",
+    "error": "An error occurred"
+  },
+  "hero": {
+    "title": "Association for Happiness of the Palestinian Child",
+    "subtitle": "A non-profit cultural and educational charitable organization",
+    "description": "We work to support orphan children and provide a safe and stable environment through educational, cultural, and social programs",
+    "cta": "Help Make a Child Happy",
+    "watchVideo": "Watch Video"
+  },
+  "about": {
+    "title": "About Us",
+    "description": "The Association for Happiness of the Palestinian Child (AHPC) is a non-profit cultural and educational charitable organization licensed by the Ministry of Interior and the Ministry of Social Development. We work to improve the lives of orphan children in Palestine by providing educational, psychological, and social support.",
+    "mission": "Our Mission",
+    "missionText": "To provide a safe and stable environment for orphan children and empower them through education and comprehensive care",
+    "vision": "Our Vision",
+    "visionText": "A Palestinian society that embraces its children and provides them with opportunities for a dignified life"
+  },
+  "activities": {
+    "title": "Our Activities",
+    "subtitle": "Discover our latest activities and events",
+    "noActivities": "No activities available at the moment",
+    "date": "Date",
+    "gallery": "Photo Gallery"
+  },
+  "news": {
+    "title": "News",
+    "subtitle": "Latest news and updates about our activities",
+    "noNews": "No news available at the moment",
+    "publishedOn": "Published on",
+    "latest": "Latest News"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "address": "Address",
+    "addressText": "Old Askar Camp - Next to Qurtoba Secondary Girls School, Nablus, Palestine",
+    "phone": "Phone",
+    "email": "Email",
+    "facebook": "Facebook",
+    "website": "Website",
+    "followUs": "Follow Us on Social Media",
+    "getInTouch": "Get in Touch"
+  },
+  "donate": {
+    "title": "Donate Now",
+    "description": "Your contribution helps us provide a better life for orphan children",
+    "whyDonate": "Why Donate?",
+    "reason1": "Support education and culture for orphan children",
+    "reason2": "Provide basic needs for children",
+    "reason3": "Organize recreational and educational activities",
+    "howToHelp": "How Can You Help?",
+    "donateNow": "Donate via PayPal",
+    "otherWays": "Other Ways to Help",
+    "volunteer": "Volunteer with Us",
+    "share": "Share Our Message"
+  },
+  "footer": {
+    "about": "About",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Information",
+    "followUs": "Follow Us",
+    "allRightsReserved": "All Rights Reserved",
+    "license": "Licensed by the Ministry of Interior and Ministry of Social Development"
+  }
+}
